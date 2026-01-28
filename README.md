@@ -13,7 +13,13 @@
   </p>
 </div>
 
----
+
+
+<img width="888" height="821" alt="Captura desde 2026-01-27 22-25-34" src="https://github.com/user-attachments/assets/cd7f5b17-d873-47b1-8856-0dc3b6be5015" />
+
+
+
+
 
 **PDF Signer Pro** is a modern web application that allows you to digitally sign PDF documents directly in your browser. Unlike other services, **your private data never leaves your device**. Both the PDF and your .p12 certificate are processed locally using advanced client-side libraries.
 
